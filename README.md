@@ -1,1 +1,1 @@
-# NNPTUD_B6
+# Nguyễn Thiện Trí - 22880603371
